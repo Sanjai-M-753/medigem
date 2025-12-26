@@ -1,0 +1,8 @@
+{
+  "name": "MediGem – AI Medical Report Interpreter",
+  "description": "An intelligent medical report interpreter that simplifies complex clinical data into patient-friendly insights using Gemini Pro Vision and Text models. Features image-to-report analysis, term simplified explanations, and a conversational health assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
